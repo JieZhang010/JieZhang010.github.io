@@ -16,6 +16,12 @@ Hi! Welcome to my homepage. I’m **Jie Zhang (张杰)**, a Professor with the I
 **<font color="blue">Internship and Graduate Students Opening</font>**: I am looking for self-motivated candidates who have solid mathematical backgrounds, strong English ability, and strong coding skills. If you are interested in doing research on Computer Vision and AI Safety, please send detailed CV to me.
 
 # Recent News 🔥
+- <span style="color:red">*NEW*</span> **2026.12**: Get the first place in RoboWorld SafeDrive-VLA Challenge of NeurIPS 2027. Congratulations to Chen Kai and all team members.
+- <span style="color:red">*NEW*</span> **2026.12**: One paper on Image Immunization is accepted by ICLR. Congratulations to Fengming and all co-authors.
+- <span style="color:red">*NEW*</span> **2026.12**: One paper on Deepfake Detection is accepted by PR. Congratulations to Fengming and all co-authors.
+- <span style="color:red">*NEW*</span> **2026.12**: One paper on Face Forgery Detection is accepted by IEEE TPAMI. Congratulations to Zonghui and all co-authors.
+- <span style="color:red">*NEW*</span> **2026.12**: One paper on OOD Detection is accepted by PR. Congratulations to Xingming and all co-authors.
+- <span style="color:red">*NEW*</span> **2026.12**: One paper on Face Forgery Video Detection is accepted by IEEE TDSC. Congratulations to Zonghui and all co-authors.
 - <span style="color:red">*NEW*</span> **2026.11**: One paper on Face Forgery Video Detection is accepted by IEEE TPAMI. Congratulations to Yingjie and all co-authors.
 - <span style="color:red">*NEW*</span> **2026.07**: One paper on Privacy Evaluation of Vision-Language Models is accepted by IEEE TIFS. Congratulations to Xiangkui and all co-authors.
 - <span style="color:red">*NEW*</span> **2026.07**: One paper on Hallucination Evaluation of Vision-Language Models is accepted by ACM MM. Congratulations to Xingming and all co-authors.
