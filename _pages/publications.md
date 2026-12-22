@@ -20,15 +20,15 @@ redirect_from:
 
 - **Poison Detection and Purification: Face-Centric Backdoor Defense for Face Forgery Detection**
 
-Zonghui Guo, Yingjie Liu, Wenqing Ge, Dongrui Wu, Zhenwei Du, Jie Zhang, Haiyong Zheng, Shiguang Shan. Poison Detection and Purification: Face-Centric Backdoor Defense for Face Forgery Detection. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). [[pdf]()]
+  Zonghui Guo, Yingjie Liu, Wenqing Ge, Dongrui Wu, Zhenwei Du, Jie Zhang, Haiyong Zheng, Shiguang Shan. Poison Detection and Purification: Face-Centric Backdoor Defense for Face Forgery Detection. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). [[pdf]()]
 
 - **Revisiting Out-of-Distribution Detection in Semantic Difference Space**
 
-Xingming Long, Jie Zhang, Shiguang Shan, Xilin Chen. Revisiting Out-of-Distribution Detection in Semantic Difference Space. Pattern Recognition. [[pdf](https://www.sciencedirect.com/science/article/abs/pii/S0031320326023010)]
+  Xingming Long, Jie Zhang, Shiguang Shan, Xilin Chen. Revisiting Out-of-Distribution Detection in Semantic Difference Space. Pattern Recognition. [[pdf](https://www.sciencedirect.com/science/article/abs/pii/S0031320326023010)]
 
 - **Flow-Guided Spatio-Temporal Inconsistency Unraveling for Face Forgery Video Detection**
 
-Zonghui Guo, Ximeng Li, Yingjie Liu, Jie Zhang, Haiyong Zheng, Shiguang Shan. Flow-Guided Spatio-Temporal Inconsistency Unraveling for Face Forgery Video Detection. IEEE Transactions on Dependable and Secure Computing (TDSC). [[pdf](https://www.computer.org/csdl/journal/tq/5555/01/11803017/2lwhXE3h5Ju)]
+  Zonghui Guo, Ximeng Li, Yingjie Liu, Jie Zhang, Haiyong Zheng, Shiguang Shan. Flow-Guided Spatio-Temporal Inconsistency Unraveling for Face Forgery Video Detection. IEEE Transactions on Dependable and Secure Computing (TDSC). [[pdf](https://www.computer.org/csdl/journal/tq/5555/01/11803017/2lwhXE3h5Ju)]
 
 - **Delving Deep Into Unraveling Spatio-Temporal Forgery Cues for Face Forgery Video Detection**
 
